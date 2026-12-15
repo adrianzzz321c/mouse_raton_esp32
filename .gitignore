@@ -1,0 +1,20 @@
+# ESP-IDF build artifacts (NUNCA subir a GitHub)
+build/
+sdkconfig.old
+managed_components/
+
+# Eclipse / Espressif-IDE metadata local
+.metadata/
+.settings/
+.cproject
+.project
+
+# Python & temporales
+__pycache__/
+*.pyc
+tools/.last_trial
+
+# Microsoft Office / temporales
+~$*
+*.tmp
+*.bak

@@ -1,0 +1,16 @@
+# Target: ESP32-C3 SuperMini
+CONFIG_IDF_TARGET="esp32c3"
+
+# Consola serial por USB-C nativo del ESP32-C3 SuperMini (USB Serial/JTAG)
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+
+# Bluetooth Low Energy (Bluedroid) para perfil BLE HID Mouse
+CONFIG_BT_ENABLED=y
+# CONFIG_BT_BLE_50_FEATURES_SUPPORTED is not set
+CONFIG_BT_BLE_42_FEATURES_SUPPORTED=y
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
+# Deshabilitar funciones Bluedroid no usadas para ahorrar Flash y RAM en ESP32-C3
+# CONFIG_BT_GATTC_ENABLE is not set
+# CONFIG_BT_BLE_42_SCAN_EN is not set
+# CONFIG_BT_BLE_42_DTM_TEST_EN is not set
